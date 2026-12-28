@@ -28,7 +28,7 @@ Insert GUID at cursor (N radio preselected from QuickGuidFormat, OK inserts
 32 lowercase hex). The dialog closes itself after each Generate (upstream
 behavior); each mode run reopens it fresh.
 
-## Expected PASS list (29)
+## Expected PASS list (30) — validated 2026-12-28, ALL PASS
 
 - 3 menu items present (mnemonics stripped) + seeded ini (4)
 - dialog open + quantity prefilled + Generate clicked, ×4 modes (New /
