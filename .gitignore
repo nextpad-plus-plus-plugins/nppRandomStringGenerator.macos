@@ -1,0 +1,5 @@
+build/
+build-rel/
+*.dylib
+!dist/*.zip
+.DS_Store
